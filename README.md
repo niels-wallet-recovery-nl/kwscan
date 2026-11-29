@@ -26,7 +26,7 @@ from them.
 Clone the repository; there is nothing to build or install and no dependencies:
 
 ```
-git clone <repo-url>
+git clone [[<repo-url>](https://github.com/niels-wallet-recovery-nl/kwscan)](https://github.com/niels-wallet-recovery-nl/kwscan)
 cd kwscan
 ```
 
