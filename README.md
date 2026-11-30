@@ -66,6 +66,10 @@ Instead of running the tool yourself, you can also use the output generated from
 ```
 sed -E 's/^[0-9]+\t//' breach_count_walk.txt | head -n 1000 > breach_walk_1000.txt
 ```
+On Windows \t is not recognized properly by SED, instead use
+```
+ cut -f2 breach_count_walk.txt | head -n 1000 > breach_walk_1000.txt
+```
 
 ## Output
 
